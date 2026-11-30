@@ -1,0 +1,6 @@
+{
+  "name": "Faro",
+  "description": "Gestión de presupuestos interactivos, tracking de aperturas en tiempo real, seguimiento en un clic y micro-CRM 360° para freelancers y micro-estudios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
